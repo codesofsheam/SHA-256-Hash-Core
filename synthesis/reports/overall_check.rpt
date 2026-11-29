@@ -1,0 +1,227 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'sha256'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'sha256'
+
+No empty modules in design 'sha256'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'sha256'
+
+No unloaded port in 'sha256'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+design 'sha256' has the following unloaded combinational elements
+pin:sha256/core/g68441/CO
+pin:sha256/core/g68451/CO
+pin:sha256/core/g68453/CO
+pin:sha256/core/g68455/CO
+pin:sha256/core/g68457/CO
+pin:sha256/core/g68459/CO
+pin:sha256/core/g68461/CO
+pin:sha256/core/g68463/CO
+pin:sha256/core/g68465/CO
+pin:sha256/core/g68467/CO
+pin:sha256/core/g68469/CO
+pin:sha256/core/g68471/CO
+pin:sha256/core/g68473/CO
+pin:sha256/core/g68475/CO
+pin:sha256/core/g68477/CO
+pin:sha256/core/g68479/CO
+pin:sha256/core/g68481/CO
+pin:sha256/core/g68485/CO
+pin:sha256/core/g68489/CO
+pin:sha256/core/g68491/CO
+pin:sha256/core/g68493/CO
+pin:sha256/core/g68495/CO
+pin:sha256/core/g68501/CO
+pin:sha256/core/g68513/CO
+pin:sha256/core/g68515/CO
+pin:sha256/core/g68517/CO
+pin:sha256/core/g68519/CO
+pin:sha256/core/g68521/CO
+pin:sha256/core/g68523/CO
+pin:sha256/core/g68525/CO
+pin:sha256/core/g68529/CO
+pin:sha256/core/g68531/CO
+pin:sha256/core/g68533/CO
+pin:sha256/core/g68535/CO
+pin:sha256/core/g68537/CO
+pin:sha256/core/g68539/CO
+pin:sha256/core/csa_tree_fac668_cdnfadd_031_0/CO
+pin:sha256/core/csa_tree_fac668_cdnfadd_031_1/CO
+pin:sha256/core/csa_tree_fac668_cdnfadd_031_2/CO
+pin:sha256/core/csa_tree_w_mem_inst_add_205_29_cdnfadd_031_0/CO
+pin:sha256/core/csa_tree_w_mem_inst_add_205_29_cdnfadd_031_1/CO
+pin:sha256/core/g68595/CO
+pin:sha256/core/g69774/S
+pin:sha256/core/g69775/S
+pin:sha256/core/g69776/S
+pin:sha256/core/g69777/S
+pin:sha256/core/g69778/S
+pin:sha256/core/g69779/S
+pin:sha256/core/g69780/S
+pin:sha256/core/g69781/S
+pin:sha256/core/g69782/S
+pin:sha256/core/g69783/S
+pin:sha256/core/g69784/S
+pin:sha256/core/g69786/S
+pin:sha256/core/g69824/S
+pin:sha256/core/g70283/S
+pin:sha256/core/g70284/CO
+pin:sha256/core/WALLACE_CSA_DUMMY_OP3_groupi_cdnfadd_031_70304/CO
+pin:sha256/core/csa_tree_fac668_cdnfadd_031_70305/CO
+pin:sha256/core/g72619/CO
+pin:sha256/core/g75556/S
+pin:sha256/core/g75560/S
+pin:sha256/core/g75590/S
+pin:sha256/core/g75591/S
+pin:sha256/core/g75605/S
+pin:sha256/core/g75606/S
+pin:sha256/core/g75613/S
+pin:sha256/core/g75640/S
+pin:sha256/core/g75645/S
+pin:sha256/core/g75657/S
+pin:sha256/core/g75660/S
+pin:sha256/core/g75666/S
+pin:sha256/core/g75668/S
+pin:sha256/core/g75670/S
+pin:sha256/core/g75672/S
+pin:sha256/core/g75682/S
+pin:sha256/core/g75690/S
+pin:sha256/core/g75766/CO
+pin:sha256/core/g75770/CO
+pin:sha256/core/g75772/CO
+Total number of unloaded combinational elements in design 'sha256' : 80
+
+ Assigns
+ ------- 
+Encountered an assign statement at port 'port:sha256/error' in design sha256
+Total number of assign statements in design 'sha256' : 1
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'sha256'
+
+No undriven sequential pin in 'sha256'
+
+No undriven hierarchical pin in 'sha256'
+
+No undriven port in 'sha256'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'sha256'
+
+No multidriven sequential pin in 'sha256'
+
+No multidriven hierarchical pin in 'sha256'
+
+No multidriven ports in 'sha256'
+
+No multidriven unloaded nets in 'sha256'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'sha256'
+
+No constant sequential pin(s) in design 'sha256'
+
+design 'sha256' has the following constant input hierarchical pin(s)
+hpin:sha256/RC_CG_HIER_INST0/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST1/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST2/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST3/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST4/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST5/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST6/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST7/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST8/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST9/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST10/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST11/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST12/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST13/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST14/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST15/test 	 (fanout : 1)
+hpin:sha256/RC_CG_HIER_INST16/test 	 (fanout : 1)
+hpin:sha256/core/RC_CG_DECLONE_HIER_INST/test 	 (fanout : 1)
+hpin:sha256/core/RC_CG_HIER_INST17/test 	 (fanout : 1)
+hpin:sha256/core/w_mem_inst_RC_CG_HIER_INST20/test 	 (fanout : 1)
+Total number of constant hierarchical pins in design 'sha256' : 20
+
+design 'sha256' has the following constant port(s)
+port:sha256/error
+Total number of constant port(s) in design 'sha256' : 1
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'sha256'
+No preserved sequential instance(s) in design 'sha256'
+No preserved hierarchical instance(s) in design 'sha256'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'sha256'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+No logical only instance(s) in design 'sha256'
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+lib_cell:default_emulate_libset_max/physical_cells/FILL1LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL16LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL2LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL32LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL4LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL64LVT
+lib_cell:default_emulate_libset_max/physical_cells/FILL8LVT
+Total number cell(s) with only physical (LEF) Info : 7
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)               80
+Assigns                                      1
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 0
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             1
+Constant Leaf Pin(s)                         0
+Constant hierarchical Pin(s)                20
+Preserved leaf instance(s)                   0
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell         7
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                     0
+
+  Done Checking the design.
