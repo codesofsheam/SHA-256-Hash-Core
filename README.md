@@ -9,13 +9,22 @@ This repository contains the complete end-to-end **RTL-to-GDSII** physical imple
 
 ---
 
-### Layout Views
+## Layout Views
+![routed_layout](docs/routed_layout.png)
 
+![amoeba_view](docs/amoeba_view.png)
 
 ---
 
 ## Implementation Results (PPA Summary)
+### Post_Synthesis
+![synth_timing](docs/synth_timing.png)
+![synth_area](synth_area/floorplan.png)
+![synth_power](docs/synth_power.png)
+![synth_design_check](docs/synth_design_check.png)
 
-
+### Post_Layout
+![post_route_power](docs/post_route_power.png)
+![post_route_area](docs/post_route_area.png)
 
 ---
