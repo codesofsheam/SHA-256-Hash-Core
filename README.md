@@ -19,7 +19,7 @@ This repository contains the complete end-to-end **RTL-to-GDSII** physical imple
 ## Implementation Results (PPA Summary)
 ### Post_Synthesis
 ![synth_timing](docs/synth_timing.png)
-![synth_area](synth_area/[synth_area.png)
+![synth_area](docs/synth_area.png)
 ![synth_power](docs/synth_power.png)
 ![synth_design_check](docs/synth_design_check.png)
 
