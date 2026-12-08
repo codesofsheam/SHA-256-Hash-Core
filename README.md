@@ -7,44 +7,37 @@ This repository contains the complete end-to-end **RTL-to-GDSII** physical imple
 * **Target Technology / PDK:** `45nm`
 * **EDA Toolchain:** Cadence Genus (Synthesis), Cadence Innovus (PnR).
 
-<<<<<<< HEAD
----
 
-## Layout Views
-![routed_layout](docs/routed_layout.png)
-
-![amoeba_view](docs/amoeba_view.png)
 
 ---
+
+## Post Layout views
+
+### Final Routed Layout
+![Clean Routed Layout](docs/routed_layout_clean.png)
+
+
+
+### Power Grid Implementation
+![Power Grid with Standard Cells](docs/powergrid_n_cells.png)
+
+### Cell Placement
+![Cell Placement](docs/cell_placement.png)
+
+---
+
 
 ## Implementation Results (PPA Summary)
-### Post_Synthesis
+### Post Synthesis 
 ![synth_timing](docs/synth_timing.png)
 ![synth_area](docs/synth_area.png)
 ![synth_power](docs/synth_power.png)
 ![synth_design_check](docs/synth_design_check.png)
 
-### Post_Layout
-![post_route_power](docs/post_route_power.png)
-![post_route_area](docs/post_route_area.png)
-=======
+
 
 ---
-
-## Physical Design Views
-
-### Cell Placement
-![Cell Placement](docs/cell_placement.png)
-
-### Power Grid Implementation
-![Power Grid with Standard Cells](docs/powergrid_n_cells.png)
-
-### Final Routed Layout
-![Clean Routed Layout](docs/routed_layout_clean.png)
-
----
-
-## Post-Route Implementation Results
+## Post Layout
 
 ### Timing Analysis
 ![Post-Route Timing and Hold Analysis](docs/post_route_timing_hold.png)
@@ -68,22 +61,5 @@ This repository contains the complete end-to-end **RTL-to-GDSII** physical imple
 
 ### Connectivity Verification
 ![Connectivity Verification](docs/connectivity_verification.png)
-
----
-
-## Post-Synthesis Results
-
-### Timing Analysis
-![Synthesis Timing](docs/synth_timing.png)
-
-### Area Analysis
-![Synthesis Area](docs/synth_area.png)
-
-### Power Analysis
-![Synthesis Power](docs/synth_power.png)
-
-### Synthesis Design Check
-![Synthesis Design Check](docs/synth_design_check.png)
->>>>>>> 24e163b (full_views)
 
 ---
