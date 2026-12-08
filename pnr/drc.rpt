@@ -1,0 +1,41 @@
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 5203.4) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+ VERIFY DRC ...... Sub-Area: {0.000 0.000 80.640 75.840} 1 of 20  Thread : 3
+ VERIFY DRC ...... Sub-Area: {0.000 151.680 80.640 227.520} 11 of 20  Thread : 2
+ VERIFY DRC ...... Sub-Area: {322.560 0.000 400.000 75.840} 5 of 20  Thread : 4
+ VERIFY DRC ...... Sub-Area: {322.560 151.680 400.000 227.520} 15 of 20  Thread : 5
+ VERIFY DRC ...... Sub-Area: {0.000 227.520 80.640 300.010} 16 of 20  Thread : 2
+ VERIFY DRC ...... Sub-Area: {322.560 227.520 400.000 300.010} 20 of 20  Thread : 6
+ VERIFY DRC ...... Sub-Area: {0.000 75.840 80.640 151.680} 6 of 20  Thread : 4
+ VERIFY DRC ...... Sub-Area: {161.280 0.000 241.920 75.840} 3 of 20  Thread : 0
+ VERIFY DRC ...... Sub-Area: {322.560 75.840 400.000 151.680} 10 of 20  Thread : 5
+ VERIFY DRC ...... Sub-Area: {80.640 0.000 161.280 75.840} 2 of 20  Thread : 0
+ VERIFY DRC ...... Sub-Area: {241.920 0.000 322.560 75.840} 4 of 20  Thread : 5
+ VERIFY DRC ...... Sub-Area: {161.280 151.680 241.920 227.520} 13 of 20  Thread : 7
+ VERIFY DRC ...... Sub-Area: {80.640 227.520 161.280 300.010} 17 of 20  Thread : 0
+ VERIFY DRC ...... Sub-Area: {241.920 227.520 322.560 300.010} 19 of 20  Thread : 1
+ VERIFY DRC ...... Sub-Area: {161.280 227.520 241.920 300.010} 18 of 20  Thread : 1
+ VERIFY DRC ...... Sub-Area: {80.640 75.840 161.280 151.680} 7 of 20  Thread : 7
+ VERIFY DRC ...... Sub-Area: {241.920 75.840 322.560 151.680} 9 of 20  Thread : 5
+ VERIFY DRC ...... Sub-Area: {80.640 151.680 161.280 227.520} 12 of 20  Thread : 7
+ VERIFY DRC ...... Sub-Area: {241.920 151.680 322.560 227.520} 14 of 20  Thread : 5
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY DRC ...... Thread : 6 finished.
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Thread : 0 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Sub-Area: {161.280 75.840 241.920 151.680} 8 of 20  Thread : 5
+ VERIFY DRC ...... Thread : 5 finished.
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU TIME: 0:00:07.0  ELAPSED TIME: 0:00:04.0  MEM: 260.0M) ***
+

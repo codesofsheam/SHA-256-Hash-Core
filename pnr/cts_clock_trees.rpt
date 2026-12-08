@@ -1,0 +1,366 @@
+Ignoring AAE DB Resetting ...
+Updating timing graph...
+  
+  Leaving CCOpt scope - BuildTimeGraph...
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: sha256
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (8 T). (MEM=5294.42)
+*** Calculating scaling factor for slow libraries using the default operating condition of each library.
+Total number of fetched objects 15475
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 16078,  96.4 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5369.7 CPU=0:00:04.8 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=5369.7 CPU=0:00:05.1 REAL=0:00:01.0)
+Save waveform /home/user_50/projects/sha256_hash_generator/pnr/innovus_temp_1240036_344569dc-63ad-4171-8930-ee18f8a06595_techcad_user_50_4gSyai/.AAE_KkIBqd/.AAE_1240036_344569dc-63ad-4171-8930-ee18f8a06595/waveform.data...
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 5360.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.2, REAL = 0:00:01.0, MEM = 5360.8M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (8 T). (MEM=5163.64)
+Glitch Analysis: View slow -- Total Number of Nets Skipped = 38. 
+Glitch Analysis: View slow -- Total Number of Nets Analyzed = 15475. 
+Total number of fetched objects 15475
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 16078,  12.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=5229.24 CPU=0:00:01.5 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=5229.24 CPU=0:00:01.6 REAL=0:00:00.0)
+  Leaving CCOpt scope - BuildTimeGraph done. (took cpu=0:00:08.9 real=0:00:02.2)
+Updating timing graph done.
+Updating latch analysis...
+  Leaving CCOpt scope - Updating latch analysis...
+  Leaving CCOpt scope - Updating latch analysis done. (took cpu=0:00:00.3 real=0:00:00.1)
+Updating latch analysis done.
+Updating ideal nets and annotations...
+Clock tree spec update: Ideal nets, transition and delay annotations were updated to match active timing constraints.
+Updating ideal nets and annotations done. (took cpu=0:00:00.0 real=0:00:00.0)
+No differences between SDC and CTS ideal net status found.
+Clock tree timing engine global stage delay update for slow_worst:setup.early...
+Clock tree timing engine global stage delay update for slow_worst:setup.early done. (took cpu=0:00:00.1 real=0:00:00.0)
+Clock tree timing engine global stage delay update for slow_worst:setup.late...
+Clock tree timing engine global stage delay update for slow_worst:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for fast_best:hold.early...
+Clock tree timing engine global stage delay update for fast_best:hold.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for fast_best:hold.late...
+Clock tree timing engine global stage delay update for fast_best:hold.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+
+Clock DAG stats:
+================
+
+---------------------------------------------------------
+Cell type                 Count    Area       Capacitance
+---------------------------------------------------------
+Buffers                    44      268.470       0.069
+Inverters                   0        0.000       0.000
+Integrated Clock Gates     20      130.644       0.005
+Discrete Clock Gates        0        0.000       0.000
+Clock Logic                20       60.876       0.011
+All                        84      459.990       0.085
+---------------------------------------------------------
+
+Clock DAG miscellaneous counts:
+===============================
+
+------------------------------
+Type                     Count
+------------------------------
+Roots                      1
+Preserved Ports            0
+Multiple Clock Inputs     20
+------------------------------
+
+
+Clock DAG sink counts:
+======================
+
+-------------------------
+Sink type           Count
+-------------------------
+Regular             1806
+Enable Latch           0
+Load Capacitance       0
+Antenna Diode          0
+Node Sink              0
+Port                   0
+Total               1806
+-------------------------
+
+
+Clock DAG wire lengths:
+=======================
+
+--------------------
+Type     Wire Length
+--------------------
+Top           0.000
+Trunk      1645.880
+Leaf      16297.320
+Total     17943.200
+--------------------
+
+
+Clock DAG hp wire lengths:
+==========================
+
+-----------------------
+Type     hp Wire Length
+-----------------------
+Top            0.000
+Trunk       1443.800
+Leaf        5331.540
+Total       6775.340
+-----------------------
+
+
+Clock DAG capacitances:
+=======================
+
+--------------------------------
+Type     Gate     Wire     Total
+--------------------------------
+Top      0.000    0.000    0.000
+Trunk    0.085    0.244    0.329
+Leaf     0.422    2.250    2.672
+Total    0.508    2.494    3.001
+--------------------------------
+
+
+Clock DAG sink capacitances:
+============================
+
+-----------------------------------------------
+Total    Average    Std. Dev.    Min      Max
+-----------------------------------------------
+0.422     0.000       0.000      0.000    0.000
+-----------------------------------------------
+
+
+Clock DAG net violations:
+=========================
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Type                    Units    Count    Average    Std. Dev.    Sum      Top 10 violations
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Remaining Transition    ns        11       0.008       0.011      0.091    [0.034, 0.020, 0.015, 0.010, 0.004, 0.003, 0.003, 0.001, 0.001, 0.001, ...]
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Clock DAG primary half-corner transition distribution:
+======================================================
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Net Type    Target    Count    Average    Std. Dev.    Min      Max      Distribution                                                                Over Target
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Trunk       0.102      53       0.057       0.025      0.004    0.101    {29 <= 0.061ns, 12 <= 0.082ns, 7 <= 0.092ns, 2 <= 0.097ns, 3 <= 0.102ns}                                      -
+Leaf        0.102      32       0.098       0.013      0.068    0.136    {0 <= 0.061ns, 1 <= 0.082ns, 8 <= 0.092ns, 6 <= 0.097ns, 6 <= 0.102ns}      {7 <= 0.107ns, 1 <= 0.112ns, 2 <= 0.122ns, 1 <= 0.153ns, 0 > 0.153ns}
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Clock DAG library cell distribution:
+====================================
+
+-----------------------------------------------
+Name              Type      Inst     Inst Area 
+                            Count    (um^2)
+-----------------------------------------------
+CLKBUFX20LVT      buffer     21       172.368
+CLKBUFX16LVT      buffer     10        68.400
+CLKBUFX12LVT      buffer      1         5.130
+CLKBUFX4LVT       buffer      2         4.788
+CLKBUFX3LVT       buffer      2         4.104
+CLKBUFX2LVT       buffer      1         1.710
+BUFX2LVT          buffer      7        11.970
+TLATNTSCAX3LVT    icg         2        13.680
+TLATNTSCAX2LVT    icg        18       116.964
+MX2X4LVT          logic       2         8.208
+CLKMX2X3LVT       logic       4        16.416
+MX2X2LVT          logic       4        12.312
+MX2X1LVT          logic       6        14.364
+MX2XLLVT          logic       4         9.576
+-----------------------------------------------
+
+
+
+Please note that the following tables reflect only the defined clock trees, so the flop counts might not include all flops in your design.
+
+Clock Tree Summary:
+===================
+
+----------------------------------------------------------------------------------------------------------------------
+Clock Tree  Clock  Bufs  Invs  Other  Max       Max     Max      Max          Standard   Wire   Gate   Clock Tree Root
+Name        Gates              Clock  Non-leaf  Leaf    Length   Source-sink  cell area  cap    cap    
+                               Cells  Fanout    Fanout  (um)     Resistance   (um^2)     (pF)   (pF)   
+                                                                 (Ohms)                                
+----------------------------------------------------------------------------------------------------------------------
+clk          20     44    0     20       17       95    442.245    2566.79     459.990   2.494  0.508  clk
+----------------------------------------------------------------------------------------------------------------------
+
+Clock Sink Summary:
+===================
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+Clock Tree  Explicit      Implicit      Explicit     Implicit     Explicit   Implicit   Posedge  Negedge  Memory  Enable  Non enable  Other
+Name        exclude pins  exclude pins  ignore pins  ignore pins  stop pins  stop pins  Flops    Flops    Clock   Latch   Latch       Sinks
+                                                                                                          Pins    Sinks   Sinks       
+-------------------------------------------------------------------------------------------------------------------------------------------
+clk              0             0             0            0           0          0       1806       0       0       0         0         0
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+Summary across all clock trees:
+===============================
+
+------------------------------------------------------------------------------------------------------------
+Clock  Bufs  Invs  Other  Max       Average   Max     Average  Max      Max          Standard   Wire   Gate
+Gates              Clock  Non-leaf  Non-leaf  Leaf    Leaf     Length   Source-sink  cell area  cap    cap
+                   Cells  Fanout    Fanout    Fanout  Fanout   (um)     Resistance   (um^2)     (pF)   (pF)
+                                                                        (Ohms)                         
+------------------------------------------------------------------------------------------------------------
+ 20     44    0     20       17     1.96226     95    56.4375  442.245    256.679     459.990   2.494  0.508
+------------------------------------------------------------------------------------------------------------
+
+Clock Sink Summary across all clock trees:
+==========================================
+
+-------------------------------------------------------------------------------------------------------------------------------
+Explicit      Implicit      Explicit     Implicit     Explicit   Implicit   Posedge  Negedge  Memory  Enable  Non enable  Other
+exclude pins  exclude pins  ignore pins  ignore pins  stop pins  stop pins  Flops    Flops    Clock   Latch   Latch       Sinks
+                                                                                              Pins    Sinks   Sinks       
+-------------------------------------------------------------------------------------------------------------------------------
+     0             0             0            0           0          0       1806       0       0       0         0         0
+-------------------------------------------------------------------------------------------------------------------------------
+
+Physical metrics across all clock trees:
+========================================
+
+-----------------------------------------------------------------------
+Metric                               Minimum  Average  Maximum  Std.dev
+-----------------------------------------------------------------------
+Source-sink routed net length (um)    2.730   89.377   442.245  98.883
+Source-sink manhattan distance (um)   2.230   59.726   177.440  52.683
+Source-sink resistance (Ohm)          3.225   52.346   256.679  55.057
+-----------------------------------------------------------------------
+
+Transition distribution for half-corner slow_worst:setup.late:
+==============================================================
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Net Type    Target    Count    Average    Std. Dev.    Min      Max      Distribution                                                                Over Target
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Trunk       0.102      53       0.057       0.025      0.004    0.101    {29 <= 0.061ns, 12 <= 0.082ns, 7 <= 0.092ns, 2 <= 0.097ns, 3 <= 0.102ns}                                      -
+Leaf        0.102      32       0.098       0.013      0.068    0.136    {0 <= 0.061ns, 1 <= 0.082ns, 8 <= 0.092ns, 6 <= 0.097ns, 6 <= 0.102ns}      {7 <= 0.107ns, 1 <= 0.112ns, 2 <= 0.122ns, 1 <= 0.153ns, 0 > 0.153ns}
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Count of violations across all clock trees:
+===========================================
+
+---------------------------------------------------------------------------------------
+Clock Tree  # Max capacitance  # Max resistance  # Max length  # Max fanout  # Slew
+Name        violations         violations        violations    violations    violations
+---------------------------------------------------------------------------------------
+clk                 0                 0               0             0           799
+---------------------------------------------------------------------------------------
+Total               0                 0               0             0           799
+---------------------------------------------------------------------------------------
+
+Note the above table per clock tree is based on CCOpt clock tree view. The violations are counted across half corners.
+
+Found a total of 0 clock tree pins with max capacitance violations.
+Found a total of 0 clock tree nets with max resistance violations.
+Found a total of 0 clock tree nets with max length violations.
+Found a total of 0 clock tree nets with max fanout violations.
+Found a total of 799 clock tree pins with a slew violation.
+
+Slew violation summary across all clock trees - Top 10 violating pins:
+======================================================================
+
+Target and measured clock slews (in ns):
+
+--------------------------------------------------------------------------------------------------------
+Half corner            Violation  Slew    Slew      Dont   Ideal  Target         Pin
+                       amount     target  achieved  touch  net?   source         
+                                                    net?                         
+--------------------------------------------------------------------------------------------------------
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][1]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][2]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][3]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][4]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][5]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][6]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][7]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][8]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][9]/CK
+slow_worst:setup.late    0.034    0.102    0.136    N      N      auto computed  block_reg_reg[4][10]/CK
+--------------------------------------------------------------------------------------------------------
+
+Target sources:
+auto extracted - target was extracted from SDC.
+auto computed - target was computed when balancing trees.
+auto scaled - target was computed by scaling the primary corner skew target when balancing trees.
+explicit - target is explicitly set via target_max_trans property.
+pin explicit - target is explicitly set for this pin via pin_target_max_trans property.
+liberty explicit - target is explicitly set via max_transition from liberty library.
+
+Found 0 pins on nets marked dont_touch that have slew violations.
+Found 0 pins on nets marked dont_touch that do not have slew violations.
+Found 0 pins on nets marked ideal_network that have slew violations.
+Found 0 pins on nets marked ideal_network that do not have slew violations.
+
+
+Report for clock tree: clk:
+===========================
+
+Clock Tree Gating Structure (Logical):
+
+# Full cycle clock gates   :  20
+Minimum clock gating depth :   1
+Maximum clock gating depth :   1
+Clock gate area (um^2)     : 130.644
+
+Clock Tree Buffering Structure (Logical):
+
+# Buffers             :  44
+# Inverters           :   0
+  Total               :  44
+Minimum depth         :   2
+Maximum depth         :   6
+Buffering area (um^2) : 268.470
+
+Clock Tree Level Structure (Logical):
+
+-----------------------------------------------------------------
+Level  Full   Posedge  Negedge  Memory  Enable  Non enable  Other
+       Cycle  Flops    Flops    Clock   Latch   Latch       Sinks
+                                Pins    Sinks   Sinks       
+-----------------------------------------------------------------
+root    20     1806       0       0       0         0         0
+  1      0        0       0       0       0         0         0
+-----------------------------------------------------------------
+Total   20     1806       0       0       0         0         0
+-----------------------------------------------------------------
+
+Target and measured clock slews (in ns):
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Timing Corner           Worst Rising  Worst Falling  Worst Rising  Worst Falling  Leaf Slew      Leaf Slew  Trunk Slew     Trunk Slew
+                        Leaf Slew     Leaf Slew      Trunk Slew    Trunk Slew     Target Type    Target     Target Type    Target
+-------------------------------------------------------------------------------------------------------------------------------------
+fast_best:hold.early       0.042          0.041         0.036          0.032      ignored            -      ignored            -
+fast_best:hold.late        0.043          0.042         0.039          0.035      ignored            -      ignored            -
+slow_worst:setup.early     0.115          0.135         0.088          0.101      ignored            -      ignored            -
+slow_worst:setup.late      0.115          0.136         0.094          0.101      auto computed  *0.102     auto computed   0.102
+-------------------------------------------------------------------------------------------------------------------------------------
+
+* - indicates that target was not met.
+
+auto extracted - target was extracted from SDC.
+auto computed - target was computed when balancing trees.
+
+

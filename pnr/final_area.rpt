@@ -1,0 +1,24 @@
+    Hinst Name                      Module Name          Inst Count           Total Area
+-------------------------------------------------------------------------------------
+sha256                                                        15188            43929.216
+  RC_CG_HIER_INST0                  RC_CG_MOD                     2               10.602
+  RC_CG_HIER_INST1                  RC_CG_MOD_1                   2                8.892
+  RC_CG_HIER_INST10                 RC_CG_MOD_10                  2                9.576
+  RC_CG_HIER_INST11                 RC_CG_MOD_11                  2                9.576
+  RC_CG_HIER_INST12                 RC_CG_MOD_12                  2                8.892
+  RC_CG_HIER_INST13                 RC_CG_MOD_13                  2                9.234
+  RC_CG_HIER_INST14                 RC_CG_MOD_14                  2                8.892
+  RC_CG_HIER_INST15                 RC_CG_MOD_15                  2               10.602
+  RC_CG_HIER_INST16                 RC_CG_MOD_16                  2                9.576
+  RC_CG_HIER_INST2                  RC_CG_MOD_2                   2                8.892
+  RC_CG_HIER_INST3                  RC_CG_MOD_3                   2               10.602
+  RC_CG_HIER_INST4                  RC_CG_MOD_4                   2               10.602
+  RC_CG_HIER_INST5                  RC_CG_MOD_5                   2                8.892
+  RC_CG_HIER_INST6                  RC_CG_MOD_6                   2               10.602
+  RC_CG_HIER_INST7                  RC_CG_MOD_7                   2                8.892
+  RC_CG_HIER_INST8                  RC_CG_MOD_8                   2                9.576
+  RC_CG_HIER_INST9                  RC_CG_MOD_9                   2               10.602
+  core                              sha256_core               11220            29627.460
+    core/RC_CG_DECLONE_HIER_INST    RC_CG_MOD_18                  3               10.602
+    core/RC_CG_HIER_INST17          RC_CG_MOD_17                  2                8.892
+    core/w_mem_inst_RC_CG_HIER_INST20 RC_CG_MOD_20                  2                9.234
